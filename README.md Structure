@@ -1,1 +1,23 @@
+**A Python-based IoTSOlution for grain spoilage using temperature / humidity. Designed for small computer deployment.**
+[![Python Version](https://img.shields.io/badge/python-3.9+blue.svg)](https://www.python.org/downloads/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/license/MIT)
+
+A Python based simulation for detecting spoilage conditions by monitoring temperature and humidity thresholds. This PoC is designed to run on a Raspberry Pi 2 and can be extended with real sensors
+
+## Features
+Simulates real time temperature and humidity data for spoilage scenarios
+Configurable thresholds for warning and ciritical alerts.
+Real-time alerting system
+Data visualisation with Matplotlib.
+Export data to CSV/JSON for futhere analysis
+
+##Installation
+
+1. Clone the repository:
+...bash
+git clone https://github.com/ your-username/spoilage-detection-poc.git
+cd spoilage-etection-poc
+pip install -r requiremetns.txt
+python spoilage detector.py
+
 
